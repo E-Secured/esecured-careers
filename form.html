@@ -1,59 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Apply Now | E-Secured</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡</text></svg>" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',Arial,Helvetica,sans-serif;background:#F7F9FC;color:#222}:root{--navy:#0A1F44;--teal:#00C2A8;--gold:#D4AF37}.container{width:90%;max-width:700px;margin:50px auto}header{background:var(--navy);padding:20px;color:white;text-align:center}
-.logo{display:flex;align-items:center;justify-content:center;gap:10px;font-size:20px;font-weight:800;font-family:'Poppins'}
-.logo-icon{font-size:24px}.e{color:white}.secured{color:var(--gold)}
-form{background:white;padding:40px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
-input,select,textarea{width:100%;padding:14px;margin:10px 0;border:2px solid #eee;border-radius:8px;font-size:16px;font-family:'Inter'}
-label{font-weight:700;color:var(--navy);margin-top:15px;display:block}
-small{color:#777;font-size:13px}
-.btn{background:var(--teal);color:white;padding:14px 28px;border:none;border-radius:50px;font-weight:bold;font-size:16px;cursor:pointer;width:100%}
-.btn:hover{background:#009c86}
-.success{display:none;background:#d4edda;color:#155724;padding:15px;border-radius:8px;margin-bottom:20px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Submit an application for career opportunities with E-Secured.">
+  <meta name="theme-color" content="#071a2f">
+  <title>Apply to E-Secured</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header>
-<div class="logo"><div class="logo-icon">🛡</div><span class="e">E-</span><span class="secured">Secured</span> Application</div>
-</header>
-<div class="container">
-<h2 style="text-align:center;color:var(--navy);margin-bottom:20px;font-family:'Poppins'">Job Application Form</h2>
-<div class="success" id="success">Application Submitted! Check your email for confirmation.</div>
+<body class="application-page">
+  <a class="skip-link" href="#application">Skip to application</a>
+  <header class="site-header compact-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html" aria-label="Return to E-Secured careers home">
+        <img src="assets/esecured-logo.png" alt="E-Secured — Your Finance, Your Law, Electronically Secured">
+      </a>
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Back to careers</a>
+    </div>
+  </header>
 
-<form action="https://formspree.io/f/xzzvqkqg" method="POST" enctype="multipart/form-data">
-<input type="hidden" name="_subject" value="New E-Secured Job Application">
-<input type="hidden" name="_autoresponse" value="Thank you for applying to E-Secured. Our recruitment team will review your application and contact you within 14 days. - E-Secured HR">
+  <main id="application" class="application-main">
+    <div class="shell application-grid">
+      <aside class="application-intro reveal is-visible">
+        <p class="eyebrow"><span></span> Application</p>
+        <h1>Tell us where you do your best work.</h1>
+        <p>Share the experience most relevant to your chosen career path. A focused application is more useful than a long one.</p>
+        <div class="application-note">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 7 11v11c0 10.5 6.8 18.4 17 22 10.2-3.6 17-11.5 17-22V11L24 4Z"/><path d="M24 19v9M24 34h.01"/></svg>
+          <div><strong>Protect your information</strong><p>Do not include banking details, passwords, tax numbers, or government identification. E-Secured never charges applicants.</p></div>
+        </div>
+        <div class="application-meta">
+          <div><span>01</span><p>Complete the form</p></div>
+          <div><span>02</span><p>Recruitment review</p></div>
+          <div><span>03</span><p>Direct follow-up if selected</p></div>
+        </div>
+      </aside>
 
-<label>Full Name *</label><input type="text" name="name" required>
-<label>Email Address *</label><input type="email" name="email" required>
-<label>Phone / WhatsApp</label><input type="tel" name="phone">
-<label>Which Role Are You Applying For? *</label>
-<select name="role" required>
-<option value="">-- Select Role --</option>
-<option>Inheritance Lawyer</option><option>Financial Counselor</option><option>Investment Management Advisor</option>
-<option>Account Manager - Client Funds</option><option>Funds Disbursement Officer</option>
-<option>Customer Care Representative</option><option>IT Support / System Monitoring</option>
-<option>Compliance Officer</option><option>General Application - Talent Pool</option>
-</select>
-<label>Experience Level</label>
-<select name="experience"><option>Job Seeker - Full Time</option><option>Employed - Side Hustle</option><option>Retired - Looking to stay active</option></select>
-<label>Upload Resume / CV *</label><input type="file" name="resume" required><small>If no CV, upload valid means of identification. PDF or JPG preferred.</small>
-<label>Cover Letter</label><textarea name="cover" rows="4"></textarea>
-<button class="btn">Submit Application</button>
-</form>
-</div>
-<script>
-const form = document.querySelector('form');
-form.addEventListener('submit', function(e){
-setTimeout(()=>{document.getElementById('success').style.display='block';}, 1000);
-});
-</script>
+      <section class="form-panel reveal is-visible" aria-labelledby="form-title">
+        <div class="form-heading">
+          <p>Career application</p>
+          <h2 id="form-title">Your details</h2>
+          <span>Fields marked * are required.</span>
+        </div>
+        <form name="career-application" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="career-application">
+          <input type="hidden" name="subject" value="New E-Secured career application">
+          <p class="hidden-field"><label>Do not fill this out: <input name="bot-field"></label></p>
+
+          <fieldset>
+            <legend>Contact information</legend>
+            <div class="field-grid two-columns">
+              <div class="field"><label for="first-name">First name *</label><input id="first-name" name="first-name" autocomplete="given-name" required></div>
+              <div class="field"><label for="last-name">Last name *</label><input id="last-name" name="last-name" autocomplete="family-name" required></div>
+            </div>
+            <div class="field-grid two-columns">
+              <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+              <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+            </div>
+            <div class="field"><label for="location">Current city and country *</label><input id="location" name="location" autocomplete="address-level2" placeholder="e.g. Austin, United States" required></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Professional background</legend>
+            <div class="field">
+              <label for="role">Career path *</label>
+              <select id="role" name="role" required>
+                <option value="">Select a career path</option>
+                <option>Inheritance Lawyer</option>
+                <option>Financial Services</option>
+                <option>Compliance Officer</option>
+                <option>Client Care</option>
+                <option>IT Support and Monitoring</option>
+                <option>General Application</option>
+              </select>
+            </div>
+            <div class="field-grid two-columns">
+              <div class="field"><label for="experience">Years of relevant experience *</label><select id="experience" name="experience" required><option value="">Select range</option><option>Less than 2 years</option><option>2–4 years</option><option>5–9 years</option><option>10+ years</option></select></div>
+              <div class="field"><label for="work-eligibility">Work eligibility *</label><select id="work-eligibility" name="work-eligibility" required><option value="">Select status</option><option>Eligible in my location</option><option>May require sponsorship</option><option>Prefer to discuss</option></select></div>
+            </div>
+            <div class="field"><label for="profile">LinkedIn, portfolio, or résumé link</label><input id="profile" name="profile-link" type="url" inputmode="url" placeholder="https://"></div>
+            <div class="field"><label for="summary">Why are you a strong fit? *</label><textarea id="summary" name="professional-summary" rows="6" maxlength="1500" required placeholder="Briefly describe your relevant experience, qualifications, and the kind of work you want to do."></textarea><div class="field-help"><span>Keep sensitive information out of your response.</span><span id="character-count">0 / 1500</span></div></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Final details</legend>
+            <div class="field"><label for="source">How did you hear about E-Secured?</label><select id="source" name="source"><option value="">Select one</option><option>Search engine</option><option>Professional network</option><option>Referral</option><option>Social media</option><option>Other</option></select></div>
+            <label class="checkbox-field"><input type="checkbox" name="accuracy-confirmed" required><span>I confirm that the information provided is accurate and understand that submitting an application does not guarantee an interview or employment. *</span></label>
+            <label class="checkbox-field"><input type="checkbox" name="privacy-consent" required><span>I consent to E-Secured using these details to review and respond to my application as described in the <a href="privacy.html" target="_blank" rel="noopener">Applicant Privacy Notice</a>. *</span></label>
+          </fieldset>
+
+          <button class="button submit-button" type="submit">Submit application <span aria-hidden="true">→</span></button>
+          <p class="form-footer-note">Questions? Email <a href="mailto:esecuredsupport@gmail.com">esecuredsupport@gmail.com</a>. Review the <a href="terms.html">Careers Site Terms</a>.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const role = new URLSearchParams(window.location.search).get('role');
+    const roleSelect = document.querySelector('#role');
+    if (role && [...roleSelect.options].some(option => option.value === role)) roleSelect.value = role;
+    const summary = document.querySelector('#summary');
+    const count = document.querySelector('#character-count');
+    summary.addEventListener('input', () => count.textContent = `${summary.value.length} / 1500`);
+  </script>
 </body>
 </html>
