@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply Now | E-Secured</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡</text></svg>" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',Arial,Helvetica,sans-serif;background:#F7F9FC;color:#222}:root{--navy:#0A1F44;--teal:#00C2A8;--gold:#D4AF37}.container{width:90%;max-width:700px;margin:50px auto}header{background:var(--navy);padding:20px;color:white;text-align:center}
+.logo{display:flex;align-items:center;justify-content:center;gap:10px;font-size:20px;font-weight:800;font-family:'Poppins'}
+.logo-icon{font-size:24px}.e{color:white}.secured{color:var(--gold)}
+form{background:white;padding:40px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+input,select,textarea{width:100%;padding:14px;margin:10px 0;border:2px solid #eee;border-radius:8px;font-size:16px;font-family:'Inter'}
+label{font-weight:700;color:var(--navy);margin-top:15px;display:block}
+small{color:#777;font-size:13px}
+.btn{background:var(--teal);color:white;padding:14px 28px;border:none;border-radius:50px;font-weight:bold;font-size:16px;cursor:pointer;width:100%}
+.btn:hover{background:#009c86}
+.success{display:none;background:#d4edda;color:#155724;padding:15px;border-radius:8px;margin-bottom:20px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><div class="logo-icon">🛡</div><span class="e">E-</span><span class="secured">Secured</span> Application</div>
+</header>
+<div class="container">
+<h2 style="text-align:center;color:var(--navy);margin-bottom:20px;font-family:'Poppins'">Job Application Form</h2>
+<div class="success" id="success">Application Submitted! Check your email for confirmation.</div>
+
+<form action="https://formspree.io/f/xzzvqkqg" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New E-Secured Job Application">
+<input type="hidden" name="_autoresponse" value="Thank you for applying to E-Secured. Our recruitment team will review your application and contact you within 14 days. - E-Secured HR">
+
+<label>Full Name *</label><input type="text" name="name" required>
+<label>Email Address *</label><input type="email" name="email" required>
+<label>Phone / WhatsApp</label><input type="tel" name="phone">
+<label>Which Role Are You Applying For? *</label>
+<select name="role" required>
+<option value="">-- Select Role --</option>
+<option>Inheritance Lawyer</option><option>Financial Counselor</option><option>Investment Management Advisor</option>
+<option>Account Manager - Client Funds</option><option>Funds Disbursement Officer</option>
+<option>Customer Care Representative</option><option>IT Support / System Monitoring</option>
+<option>Compliance Officer</option><option>General Application - Talent Pool</option>
+</select>
+<label>Experience Level</label>
+<select name="experience"><option>Job Seeker - Full Time</option><option>Employed - Side Hustle</option><option>Retired - Looking to stay active</option></select>
+<label>Upload Resume / CV *</label><input type="file" name="resume" required><small>If no CV, upload valid means of identification. PDF or JPG preferred.</small>
+<label>Cover Letter</label><textarea name="cover" rows="4"></textarea>
+<button class="btn">Submit Application</button>
+</form>
+</div>
+<script>
+const form = document.querySelector('form');
+form.addEventListener('submit', function(e){
+setTimeout(()=>{document.getElementById('success').style.display='block';}, 1000);
+});
+</script>
+</body>
+</html>
